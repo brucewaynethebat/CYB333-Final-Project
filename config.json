@@ -1,0 +1,10 @@
+{
+    "log_file": "/var/log/secure",
+    "audit_log": "blocked_ips.log",
+    "failed_threshold": 5,
+    "whitelist": [
+      "127.0.0.1",
+      "::1"
+    ],
+    "dry_run": true
+  }
